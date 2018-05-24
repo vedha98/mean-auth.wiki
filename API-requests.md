@@ -1,6 +1,6 @@
 # User requests
 
-## register
+## Register
 
 used to register new user
 ### the route
@@ -16,7 +16,7 @@ password: String,
 username: String
 }
 ```
-## authenticate
+## Authenticate
 
 used to login
 ### the route
@@ -31,7 +31,7 @@ username: String
 }
 ```
 returns the token and user information
-## validate
+## Validate
 
 used to verify the email
 ### the route
@@ -40,7 +40,7 @@ get  /users/validate?token="the generated code"
 ```
 redirects to the webpage
 
-## profile
+## Profile
 
 used to get the profile of the user
 ### the route
@@ -51,7 +51,7 @@ get   /users/profile
 ```
 Authorization : the token generated
 ```
-## update product
+## Update product
 
 used to register a new product to the user
 ### the route
@@ -74,7 +74,7 @@ Authorization : the token generated
 
 # Product requests
 
-## get product
+## Get product
 
 used to get info of a product
 ### the route
@@ -91,7 +91,7 @@ id: String,
 ```
 Authorization : the token generated
 ```
-## add product
+## Add product
 
 used to add a new product
 ### the route
