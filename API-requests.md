@@ -71,6 +71,26 @@ body:String
 ```
 Authorization : the token generated
 ```
+## Validate number of users
+used to limit the number of users per account
+### the route
+```
+post /users/validateconnection
+```
+### Header should contain
+```
+Authorization : the token generated
+```
+## Logout all devices
+used to logout all the devices from the account
+### the route
+```
+post /users/logoutalldevices
+```
+### Header should contain
+```
+Authorization : the token generated
+```
 
 # Product requests
 
