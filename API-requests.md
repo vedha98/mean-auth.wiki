@@ -77,6 +77,10 @@ used to limit the number of users per account
 ```
 post /users/validateconnection
 ```
+### Body should contain
+```
+ip:String
+```
 ### Header should contain
 ```
 Authorization : the token generated
@@ -85,13 +89,10 @@ Authorization : the token generated
 used to logout all the devices from the account
 ### the route
 ```
-post /users/logoutalldevices
+put /users/logoutalldevices
 ```
 
-### Body should contain
-```
-ip:String
-```
+
 ### Header should contain
 ```
 Authorization : the token generated
