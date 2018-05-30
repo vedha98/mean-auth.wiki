@@ -87,6 +87,11 @@ used to logout all the devices from the account
 ```
 post /users/logoutalldevices
 ```
+
+### Body should contain
+```
+ip:String
+```
 ### Header should contain
 ```
 Authorization : the token generated
